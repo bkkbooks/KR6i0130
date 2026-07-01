@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0130/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0130/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 羅云忍辱經
+  identifiers:
+    krp: KR6i0130
+    cbeta: T14n0500
+    cbeta_old_id: T14n0500
+    authorityid: CA0002151
+    json_key: T0500
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0500.xml
+    old_id: T14n0500
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0130_000-T.yaml, hash: 'sha256:500a933305d4e3fe9857d4f175079f1c6d126febc9b681a7c28c03c2fa2b1e2c'}
+  - {seq: 1, filename: KR6i0130_001-T.yaml, hash: 'sha256:b81e3d99273b06a6687584e18cf2f87361ccca42b441f18b07c0d9e9fdefd8b2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0130_000-T.markers.yaml, hash: 'sha256:1529eb5f02bb4d18f7c1c3c090d2d88037e21809c1512eba1486e0c8728ae353'}
+  - {seq: 1, role: markers, filename: assets/KR6i0130_001-T.markers.yaml, hash: 'sha256:cc4ea4117644f9bea2efc270290acfa51cb22475b6b7408d527355987b831cbc'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0130_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1257
+  label: 羅云忍辱經
+  type: juan
+  level: 1
+hash: sha256:49f349579e7e351692927377ce5731225be9159e94b860b839121536ad3142a8
