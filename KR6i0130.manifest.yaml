@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0130_000.yaml, hash: 'sha256:500a933305d4e3fe9857d4f175079f1c6d126febc9b681a7c28c03c2fa2b1e2c'}
-  - {seq: 1, filename: KR6i0130_001.yaml, hash: 'sha256:3094f978db479f83d585554b7ac2a26619e8e65346ec937de4918030020831fd'}
+  - {seq: 1, filename: KR6i0130_001.yaml, hash: 'sha256:b81e3d99273b06a6687584e18cf2f87361ccca42b441f18b07c0d9e9fdefd8b2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0130_001.markers.yaml, hash: 'sha256:d02f763023325c5f0a2071d388ff0d648d7b5436635f3fac9ced97c117fca8b6'}
+  - {seq: 0, role: markers, filename: assets/KR6i0130_000.markers.yaml, hash: 'sha256:e76ba08a663e90d33d29ba666398444cb29c936668870ac6bb980172aa175b33'}
+  - {seq: 1, role: markers, filename: assets/KR6i0130_001.markers.yaml, hash: 'sha256:3d3e0bf6c1f5a7b8f1401faf38b6c19b4d817166e0e6c75aab6bd793ea398412'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 羅云忍辱經
   type: juan
   level: 1
-hash: sha256:0e25cbe81de4287522cee92bd3ecd47376ac83488ffd9f89cc9cc5343d2d0e36
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:0833f268ac780f101cf868116e7a5eae4351232542174ec6c583d871ebe7b4ec
