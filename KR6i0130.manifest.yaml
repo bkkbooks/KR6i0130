@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0130/v1
 canonical_location: https://kanripo.org/bkk/KR6i0130/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 羅云忍辱經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0130_000.yaml, hash: 'sha256:500a933305d4e3fe9857d4f175079f1c6d126febc9b681a7c28c03c2fa2b1e2c'}
-  - {seq: 1, filename: KR6i0130_001.yaml, hash: 'sha256:b81e3d99273b06a6687584e18cf2f87361ccca42b441f18b07c0d9e9fdefd8b2'}
+  - {seq: 1, filename: KR6i0130_001.yaml, hash: 'sha256:fc9fa41d7d5aa261313deaec9e2177d3a93666a13134a57f3239fec8529a6980'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0130_000.markers.yaml, hash: 'sha256:e76ba08a663e90d33d29ba666398444cb29c936668870ac6bb980172aa175b33'}
-  - {seq: 1, role: markers, filename: assets/KR6i0130_001.markers.yaml, hash: 'sha256:3d3e0bf6c1f5a7b8f1401faf38b6c19b4d817166e0e6c75aab6bd793ea398412'}
+  - {seq: 1, role: markers, filename: assets/KR6i0130_001.markers.yaml, hash: 'sha256:cf6205e2fa6ec6e7818529f6d8e54a92eefddcad42da064a4add351eded75760'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 羅云忍辱經
   type: juan
   level: 1
-hash: sha256:0833f268ac780f101cf868116e7a5eae4351232542174ec6c583d871ebe7b4ec
+hash: sha256:9bad70a97d8f39e3e07b9c3056b9677d94a8c2255d4592c73e6876c5dc0075c9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
